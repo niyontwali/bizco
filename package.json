@@ -4,10 +4,10 @@
   "main": "index.js",
   "license": "MIT",
   "scripts": {
-    "dev": "nodemon --exec babel-node src/index.js",
-    "build": "rm -rf dist && babel src --out-dir dist  --copy-files",
+    "dev": "node init && nodemon --exec babel-node src/index.js",
+    "build": "node init && rm -rf dist && babel src --out-dir dist  --copy-files",
     "serve": "node dist/index.js",
-    "start": "npm run build && npm run serve"
+    "start": "node init && npm run build && npm run serve"
   },
   "dependencies": {
     "body-parser": "^1.20.1",
